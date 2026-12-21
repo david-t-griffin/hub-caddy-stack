@@ -1,0 +1,9 @@
+# david-t-griffin/hub-caddy-stack
+.DS_Store
+*.local
+coverage/
+*.log
+*.bak
+build/
+.vscode/
+.env.local
