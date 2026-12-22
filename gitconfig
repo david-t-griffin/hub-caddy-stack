@@ -1,0 +1,5 @@
+# configured for hub-caddy-stack (david-t-griffin)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
